@@ -1096,7 +1096,7 @@ if numba_available:
         u_ns, v_ns, phi, c, rho_ice, dx, dy, lx
     ):
         """
-        q=4 in-place 2-D rigid-body projection.
+        q=4 in-place rigid-body projection.
 
         Extract from the CURRENT pressure-corrected NS field:
             U_ice, V_ice, Omega_ice
@@ -2959,11 +2959,11 @@ def write_vtk(
 
     with open(filename, "w", encoding="utf-8") as f:
         f.write("# vtk DataFile Version 3.0\n")
-        f.write("2D three-phase ice melting\n")
+        f.write("Three-phase ice melting\n")
         f.write("ASCII\n")
         f.write("DATASET STRUCTURED_POINTS\n")
 
-        # One 2-D plane. Coordinates correspond to solver cell centres.
+        # Coordinates correspond to solver cell centres.
         f.write(f"DIMENSIONS {nx_cells} {ny_cells} 1\n")
         f.write(f"ORIGIN {x[0]:.16e} {y[0]:.16e} 0.0\n")
         f.write(f"SPACING {dx_grid:.16e} {dy_grid:.16e} 1.0\n")
@@ -3093,7 +3093,7 @@ def main():
     use_solid_damping = ice_velocity_treatment == "damped"
     os.makedirs(output_dir, exist_ok=True)
 
-    print("Two-dimensional three-phase phase-field simulation of ice melting")
+    print("Three-phase phase-field simulation of ice melting")
     print(f"Grid {nx_cells} x {ny_cells}, domain {lx*1e3:.3f} mm x {ly*1e3:.3f} mm")
     print(f"Time step {dt_step:.3e} s, {n_steps} steps, final time {n_steps*dt_step:.6e} s")
     print(f"Ice velocity treatment = {ice_velocity_treatment}")

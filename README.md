@@ -1,6 +1,6 @@
 # Three-phase phase-field ice melting
 
-MPI-parallel solver for the AC–CH–NS–energy model with phase-change-induced velocity divergence, latent heat, wall wettability and rigid-body ice motion. The default example is a short execution and performance test for the measured axisymmetric droplet profile, a 75 × 50 × 75 physical grid, a 5 × 5 MPI process grid, a time step of 1e-6 s, and 10,000 time steps (0.01 s). VTK snapshots are written to `data/` at step 0, every 5,000 time steps.
+MPI-parallel solver for the AC–CH–NS–energy model with phase-change-induced velocity divergence, latent heat, wall wettability and rigid-body ice motion. The default example is a short execution and performance test for the measured axisymmetric droplet profile, a 75 × 50 × 75 physical grid, a 5 × 5 MPI process grid, a time step of 1e-6 s, and 10,000 time steps (0.01 s). VTK snapshots are written to `data/` at step 0, every 1,000 time steps.
 
 ## Build and run
 

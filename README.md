@@ -12,7 +12,7 @@ make
 mpirun -np 25 ./PFMICE
 ```
 
-The default example uses the measured axisymmetric droplet profile, a 75 × 50 × 75 physical grid, a 5 × 5 MPI process grid, a time step of 1e-6 s, and 10,000 time steps (0.01 s). VTK snapshots are written to `data/` at step 0, every 5,000 time steps, and at the final step. The example is a short execution and performance test, not a full melting simulation or a verified reproduction of a published figure. 
+The default example uses the measured axisymmetric droplet profile, a 75 × 50 × 75 physical grid, a 5 × 5 MPI process grid, a time step of 1e-6 s, and 10,000 time steps (0.01 s). VTK snapshots are written to `data/` at step 0, every 1,000 time steps, and at the final step. The example is a short execution and performance test, not a full melting simulation or a verified reproduction of a published figure. 
 
 Runtime settings can be overridden without recompiling. For example, to run 10,000 steps without periodic output:
 
